@@ -1,1 +1,9 @@
-Welcome to the .vim wiki!
+Ahora que ya tenemos vim instalado y "tuneado" estariá bien aprender a usarlo :sweat_smile: 
+
+Aqui veremos como modificar la configuración general del editor, adicionar nuevos plugins y eliminarlos, como configurar estos plugins, adicionar o cambiar atajos del teclado para el editor(keymaps) y aprender a usar estos atajos y comandos !!!!
+
+- [Guia de comandos](https://github.com/zafraedu/.vim/wiki/Guia-de-comandos)
+- [Configuración general del editor]()
+- [Instalar Plugins]()
+- [Editar Plugins]()
+- [Configurar keymap]()
