@@ -1,4 +1,4 @@
-1. [Guía de comandos]()
+1. [Guía de comandos](https://github.com/zafraedu/.vim/wiki/Guia-de-comandos)
 2. [Configuracion general]()
 3. [Instalar Plugins]()
 4. [Configurar Plugins]()
