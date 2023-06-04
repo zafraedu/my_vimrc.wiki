@@ -1,0 +1,5 @@
+1. [Guía de comandos]()
+2. [Configuracion general]()
+3. [Instalar Plugins]()
+4. [Configurar Plugins]()
+5. [Atajos de teclado]()
