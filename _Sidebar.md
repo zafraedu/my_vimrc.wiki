@@ -1,5 +1,5 @@
 1. [Guía de comandos](https://github.com/zafraedu/.vim/wiki/Guia-de-comandos)
-2. [Configuracion general]()
+2. [Configuracion general](https://github.com/zafraedu/vim/wiki/Configuraci%C3%B3n-general)
 3. [Instalar Plugins]()
 4. [Configurar Plugins]()
 5. [Atajos de teclado]()
