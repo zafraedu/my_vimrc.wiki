@@ -5,7 +5,7 @@ Aqui veremos como modificar la configuración general del editor, adicionar nuev
 [![Vim Logo](https://github.com/vim/vim/raw/master/runtime/vimlogo.gif)](https://www.vim.org)
 
 - [Guia de comandos](https://github.com/zafraedu/.vim/wiki/Guia-de-comandos)
-- [Configuración general del editor]()
+- [Configuración general del editor](https://github.com/zafraedu/vim/wiki/Configuraci%C3%B3n-general)
 - [Instalar Plugins]()
 - [Editar Plugins]()
 - [Configurar keymap]()
