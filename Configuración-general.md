@@ -2,5 +2,7 @@ El archivo de ***configuración general*** se llama `settings.vim` y se encuentr
 lo podemos editar con este comando:
 
 ```bash
+
 vim ~/.vim/general/settings.vim
+
 ```
