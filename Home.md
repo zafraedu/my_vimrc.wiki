@@ -6,7 +6,7 @@ Aqui veremos como modificar la configuración general del editor, adicionar nuev
 
 - [Guia de comandos](https://github.com/zafraedu/.vim/wiki/Guia-de-comandos)
 - [Configuración general del editor](https://github.com/zafraedu/vim/wiki/Configuraci%C3%B3n-general)
-- [Instalar Plugins]()
+- [Instalar Plugins](https://github.com/zafraedu/vim/wiki/Instalar-plugins)
 - [Editar Plugins]()
 - [Configurar keymap]()
 
