@@ -1,3 +1,4 @@
+0. [HOME](https://github.com/zafraedu/.vim/wiki/home)
 1. [Guía de comandos](https://github.com/zafraedu/.vim/wiki/Guia-de-comandos)
 2. [Configuracion general](https://github.com/zafraedu/vim/wiki/Configuraci%C3%B3n-general)
 3. [Instalar Plugins](https://github.com/zafraedu/vim/wiki/Instalar-plugins)
