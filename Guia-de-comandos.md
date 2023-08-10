@@ -82,7 +82,7 @@
 |Ctrl + w (movimiento del cursor) | Navegar entre los splits           |
 >la tecla leader es una tecla que especificamos a la hora de crear nuestros [keymaps]()
 por defecto es "," (comma)
-
+>
 >movimientos del cursor (h j k l)
 
 
