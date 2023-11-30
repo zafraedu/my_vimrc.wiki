@@ -37,7 +37,7 @@
 | dw            | Cortar palabra                    |
 | D             | Cortar hasta el final de la linea |
 | yy            | Copiar linea actual               |
-| pp            | Pegar en la linea de abajo        |
+| p             | Pegar en la linea de abajo        |
 >si lo que quieres es copiar una selección de texto o parecido, hay que ir alternando entre los distintos modos
 
 ##  Selección de texto (Visual Mode)
