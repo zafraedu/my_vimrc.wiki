@@ -75,7 +75,7 @@
 ## Splits
 | **Comando** | Descripción |
 | ----------- | ----------- |
-| :vs                             | Crear split vertical               |
+| :vsplit                         | Crear split vertical               |
 | (Leader)ns                      | Lo mismo que `:vs` **(keymap)**    |
 | :split                          | Crear split horizontal             |
 | (Leader)ni                      | Lo mismo que `:split` **(keymap)** |
