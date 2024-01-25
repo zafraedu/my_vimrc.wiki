@@ -45,7 +45,6 @@
 | ----------- | ----------- |
 | v             | Se activa selección tipo carácter    |
 | V             | Se activa selección a nivel de linea |
-| Ctrl + v      | Se activa selección a nivel de caja  |
 
 
 
@@ -68,18 +67,15 @@
 | gt              | Siguiente pestaña                              |
 | gT              | Pestaña anterior                               |
 | (num)gt         | Ir a la pestaña (num)                          |
-| ty              | Siguiente buffer **(keymap)**                  |
-| tr              | Buffer anterior **(keymap)**                   |
 | td              | Eliminar buffer actual **(keymap)**            |
 
 ## Splits
 | **Comando** | Descripción |
 | ----------- | ----------- |
 | :vsplit                         | Crear split vertical               |
-| (Leader)ns                      | Lo mismo que `:vs` **(keymap)**    |
+| Ctrl + \                        | Lo mismo que `:vs` **(keymap)**    |
 | :split                          | Crear split horizontal             |
-| (Leader)ni                      | Lo mismo que `:split` **(keymap)** |
-|Ctrl + w (movimiento del cursor) | Navegar entre los splits           |
+| Ctrl + w (movimiento del cursor) | Navegar entre los splits           |
 >la tecla leader es una tecla que especificamos a la hora de crear nuestros [keymaps]()
 por defecto es "," (comma)
 >
@@ -92,7 +88,7 @@ por defecto es "," (comma)
 ## Side Bar
 | Comando  | Descripción |
 | -------- | ----------- |
-| Ctrl + a   | abrir/cerrar el side bar |
+| Ctrl + b   | abrir/cerrar el side bar |
 
 ## Buscador del directorio
 | Comando  | Descripción |
